@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(sudo npm *)",
+      "Bash(chmod -R u+w ~/.npm/_cacache)",
+      "Bash(node --input-type=module --eval \"import\\('./electron/db.js'\\).catch\\(e => console.log\\('Expected \\(no electron context\\):', e.message\\)\\)\")",
+      "Bash(npx vite *)",
+      "Bash(electron .)",
+      "Bash(./node_modules/.bin/electron .)",
+      "Bash(pkill -f \"electron \\\\.\")",
+      "Bash(pkill -f \"electron\")",
+      "Bash(npm run *)",
+      "Bash(pkill -f \"vite\\\\|electron\")",
+      "Bash(VITE_DEV_SERVER_URL=http://localhost:5173/ ./node_modules/.bin/electron .)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d.get\\('exports', {}\\), indent=2\\)\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(\"node_modules/electron/dist/Electron.app/Contents/MacOS/Electron\" .)",
+      "Bash(echo \"exit: $?\")",
+      "Read(//Applications/Trae.app/Contents/Resources/app/out/**)",
+      "Bash(grep -c \"electron\" /Applications/Trae.app/Contents/Resources/app/out/main.js head -5 /Applications/Trae.app/Contents/Resources/app/out/main.js)",
+      "Read(//tmp/**)"
+    ],
+    "additionalDirectories": [
+      "/Users/pratyushvidyarthi/.npm/_cacache/tmp",
+      "/Users/pratyushvidyarthi/.npm/_cacache/content-v2/sha512/ac/b6"
+    ]
+  }
+}
